@@ -1,1 +1,16 @@
 /build
+# Gradle / build
+.gradle/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Local configs
+local.properties
