@@ -54,7 +54,7 @@ class MainActivity : ComponentActivity() {
                                 navArgument("movieId") { type = NavType.Companion.IntType }
                             )
                         ) { backStackEntry ->
-//                            DetailsScreen(backStackEntry)
+
                         }
                     }
 
